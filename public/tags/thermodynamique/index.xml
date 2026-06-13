@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Thermodynamique on SigmaConcours</title>
+		<link>http://localhost:1313/tags/thermodynamique/</link>
+		<description>Recent content in Thermodynamique on SigmaConcours</description>
+		<generator>Hugo</generator>
+		<language>fr-fr</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Jun 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/thermodynamique/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mines-Ponts 2025 - Physique 1</title>
+				<link>http://localhost:1313/docs/spe/physique/mines-physique-2025/</link>
+				<pubDate>Sat, 13 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/docs/spe/physique/mines-physique-2025/</guid>
+				<description>&lt;h2 id=&#34;-téléchargements&#34;&gt;📄 Téléchargements &lt;a href=&#34;#-t%c3%a9l%c3%a9chargements&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;i class=&#34;material-icons align-middle&#34;&gt;link&lt;/i&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/pdf/Physique_PSI_1_2026.pdf&#34;&gt;Télécharger le Sujet (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/pdf/mines-physique-2025-corrige.pdf&#34;&gt;Télécharger le Corrigé (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

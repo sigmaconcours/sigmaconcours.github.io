@@ -1,0 +1,26 @@
+baseURL = 'https://sigmaconcours.github.io/'
+languageCode = 'fr-fr'
+title = 'SigmaConcours'
+
+[module]
+  [[module.imports]]
+    path = "github.com/colinwilson/lotusdocs"
+    disable = false
+  [[module.imports]]
+    path = "github.com/gohugoio/hugo-mod-bootstrap-scss/v5"
+    disable = false
+
+[params]
+  docsversion = "v1.0"
+  description = "Annales, sujets et corrigés gratuits pour CPGE Scientifiques"
+  repo = "https://github.com/sigmaconcours/sigmaconcours.github.io"
+  logoText = "Sigma"
+  logoIcon = "Σ"
+  sidebar_open = true
+  breadcrumbs = true
+  backToTop = true
+
+[markup]
+  [markup.tableOfContents]
+    endLevel = 3
+    startLevel = 2
